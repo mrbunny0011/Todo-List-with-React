@@ -58,7 +58,7 @@ function App() {
           {tasks.map((task) => {
             return (
               <div className="flex gap-3 bg-zinc-700 m-1 px-2 py-1 rounded">
-                {/* <DivForTask data={task} /> */}
+                { <DivForTask data={task} /> }
                 <Button
                   add={() => {
                     deleteOne(task);
